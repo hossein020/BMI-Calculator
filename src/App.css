@@ -1,0 +1,128 @@
+/* کانتینر اصلی */
+.game-guess {
+    text-align: center;
+    margin-top: 50px;
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    background: linear-gradient(135deg, #ffecd2, #fcb69f, #ff9a9e);
+    padding: 50px;
+    border-radius: 25px;
+    width: 400px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.25);
+    border: 4px solid rgba(255, 255, 255, 0.4);
+    transition: transform 0.3s;
+}
+
+.game-guess:hover {
+    transform: scale(1.02);
+}
+
+/* ورودی عدد */
+input {
+    padding: 14px;
+    font-size: 18px;
+    margin: 10px 0;
+    border-radius: 15px;
+    border: 2px solid #ff6f91;
+    outline: none;
+    width: 180px;
+    text-align: center;
+    transition: all 0.3s ease, box-shadow 0.3s;
+}
+
+input:focus {
+    border-color: #ff6f91;
+    box-shadow: 0 0 15px #ff6f91;
+    transform: scale(1.05);
+}
+
+/* دکمه حدس زدن */
+button.guess-btn {
+    padding: 14px 24px;
+    margin: 10px 5px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 50px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(45deg, #f83600, #f9d423, #fbc531);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+button.guess-btn:hover {
+    transform: scale(1.12) rotate(-3deg);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    filter: brightness(1.2);
+}
+
+/* دکمه شروع دوباره */
+button.reset-btn {
+    padding: 14px 24px;
+    margin: 10px 5px;
+    font-size: 18px;
+    cursor: pointer;
+    border-radius: 50px;
+    border: none;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(45deg, #43e97b, #38f9d7, #0f9bff);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+    transition: transform 0.2s, box-shadow 0.2s, filter 0.2s;
+}
+
+button.reset-btn:hover {
+    transform: scale(1.12) rotate(3deg);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+    filter: brightness(1.2);
+}
+
+/* پیام‌ها */
+.success {
+    color: #ffd700;
+    font-weight: bold;
+    font-size: 22px;
+    text-shadow: 0 0 10px #fff, 0 0 20px #ff0, 0 0 30px #ff0;
+    animation: pop 0.5s ease forwards;
+}
+
+.fail {
+    color: #ff4b2b;
+    font-weight: bold;
+    font-size: 20px;
+    animation: shake 0.5s ease;
+}
+
+.normal {
+    color: #333;
+    font-size: 18px;
+    animation: fadeIn 0.5s ease;
+}
+
+/* تعداد تلاش‌ها */
+p {
+    margin: 8px 0;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* انیمیشن‌ها */
+@keyframes pop {
+    0% { transform: scale(0.5); opacity: 0; }
+    50% { transform: scale(1.2); opacity: 1; }
+    100% { transform: scale(1); }
+}
+
+@keyframes shake {
+    0%, 100% { transform: translateX(0); }
+    25% { transform: translateX(-6px); }
+    50% { transform: translateX(6px); }
+    75% { transform: translateX(-6px); }
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-5px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
