@@ -1,10 +1,12 @@
 import { createContext, memo, useCallback, useEffect, useMemo, useRef, useState } from 'react'
+import BMICalculator from './BMICalculator'
 import './App.css'
-import TodoList from './TodoList'
 
 function App(){
     return(
-      <TodoList />
+      <>
+      <BMICalculator />
+      </>
     )
 }
 
