@@ -1,66 +1,108 @@
 /* BMICalculator.css */
 
-/* بدنه اصلی */
+body {
+  font-family: "Vazir", sans-serif;
+  background: linear-gradient(135deg, #bbdefb, #90caf9, #64b5f6);
+  background-size: 300% 300%;
+  animation: bgmove 8s ease infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+/* حرکت ملایم پس‌زمینه */
+@keyframes bgmove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
 .bmi {
-    max-width: 400px;
-    margin: 50px auto;
-    padding: 25px;
-    border-radius: 15px;
-    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
-    background-color: #f9f9f9;
-    font-family: 'Arial', sans-serif;
-  }
-  
-  /* بخش ورودی‌ها */
-  .weight h1 {
-    font-size: 18px;
-    margin-bottom: 8px;
-    color: #333;
-  }
-  
-  .weight input {
-    width: 100%;
-    padding: 10px 12px;
-    margin-bottom: 20px;
-    border: 1px solid #ccc;
-    border-radius: 8px;
-    font-size: 16px;
-  }
-  
-  /* دکمه محاسبه */
-  button {
-    width: 100%;
-    padding: 12px;
-    font-size: 16px;
-    background-color: #4CAF50;
-    color: white;
-    border: none;
-    border-radius: 8px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-  }
-  
-  button:hover {
-    background-color: #45a049;
-  }
-  
-  /* بخش نمایش نتیجه */
-  .result {
-    margin-top: 25px;
-    padding: 15px;
-    background-color: #e3f2fd;
-    border-radius: 10px;
-    text-align: center;
-  }
-  
-  .result h2 {
-    margin-bottom: 10px;
-    color: #1976d2;
-  }
-  
-  .result p {
-    margin: 5px 0;
-    font-size: 16px;
-    color: #333;
-  }
-  
+  background: #ffffffcc;
+  padding: 40px 30px;
+  border-radius: 30px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  width: 380px;
+  text-align: center;
+  position: relative;
+  border: 3px solid #64b5f6;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* کارت کمی بالا پایین شناور میشه */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.bmi h2 {
+  color: #1565c0;
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.bmi input {
+  width: 90%;
+  padding: 12px;
+  margin: 12px 0;
+  border: 2px solid #64b5f6;
+  border-radius: 18px;
+  font-size: 15px;
+  outline: none;
+  transition: 0.3s;
+  background: #e3f2fd;
+}
+
+.bmi input:focus {
+  border-color: #1565c0;
+  background: #bbdefb;
+}
+
+.bmicalculator {
+  margin-top: 20px;
+  padding: 12px 25px;
+  background: linear-gradient(135deg, #64b5f6, #42a5f5, #2196f3);
+  background-size: 200% 200%;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.4s ease;
+}
+
+.bmicalculator:hover {
+  background-position: 100% 0;
+  transform: scale(1.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.result {
+  margin-top: 25px;
+  padding: 18px;
+  border-radius: 20px;
+  background: #e3f2fd;
+  border: 2px dashed #64b5f6;
+  animation: pop 0.4s ease;
+}
+
+.result h2 {
+  margin: 0;
+  font-size: 20px;
+  color: #0d47a1;
+}
+
+.result p {
+  margin: 10px 0;
+  font-size: 16px;
+  color: #1565c0;
+  font-weight: bold;
+}
+
+@keyframes pop {
+  0% { transform: scale(0.7); opacity: 0; }
+  100% { transform: scale(1); opacity: 1; }
+}
